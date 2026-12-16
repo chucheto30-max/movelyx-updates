@@ -1,14 +1,14 @@
 {
-  "versionCode": 61,
+  "versionCode": 84,
   "versionName": "1.60",
   "packageName": "com.movelyx.app",
-  "apkUrl": "https://github.com/chucheto30-max/movelyx-updates/releases/download/v1.60/MOVELYX-1.60-actualizacion.apk",
-  "sha256": "d8e70b3875003bd07124364f831313d50c56123c84b3d461aa9c1754c40751a5",
-  "bytes": 25335409,
+  "apkUrl": "https://github.com/chucheto30-max/movelyx-updates/releases/download/v1.60-b84/MOVELYX-1.60-actualizacion.apk",
+  "sha256": "2e59d7fc4e59037c65de3965c2f351977ed14ab58fe198291a8b93b00f82b157",
+  "bytes": 26067313,
   "minSdk": 24,
-  "notes": "MOVELYX 1.60\n\n- Refreshed blue and violet home screen with colorful genre shortcuts.\n- Simpler player controls: press Down to show the menu and choose Episodes when needed.\n- Improved playback recovery and audio language matching.\n- Request movies and series through a WhatsApp QR code, in English or Spanish.",
+  "notes": "Faster playback startup, bilingual search, expanded cast and more relevant recommendations.",
   "notesByLanguage": {
-    "en": "MOVELYX 1.60\n\n- Refreshed blue and violet home screen with colorful genre shortcuts.\n- Simpler player controls: press Down to show the menu and choose Episodes when needed.\n- Improved playback recovery and audio language matching.\n- Request movies and series through a WhatsApp QR code, in English or Spanish.",
-    "es": "MOVELYX 1.60\n\n• Inicio renovado en azul y violeta, con accesos de colores por género.\n• Controles más sencillos: pulsa Abajo para mostrar el menú y elige Episodios cuando quieras abrirlos.\n• Mejoras en la recuperación de reproducción y la selección del idioma de audio.\n• Pedidos de películas y series mediante un QR de WhatsApp, en inglés y español."
+    "en": "Faster playback startup, bilingual search, expanded cast and more relevant recommendations.",
+    "es": "Arranque de video más rápido, búsqueda bilingüe, reparto ampliado y recomendaciones más relacionadas."
   }
 }
