@@ -1,14 +1,14 @@
 {
-  "versionCode": 84,
-  "versionName": "1.60",
+  "versionCode": 85,
+  "versionName": "1.61",
   "packageName": "com.movelyx.app",
-  "apkUrl": "https://github.com/chucheto30-max/movelyx-updates/releases/download/v1.60-b84/MOVELYX-1.60-actualizacion.apk",
-  "sha256": "2e59d7fc4e59037c65de3965c2f351977ed14ab58fe198291a8b93b00f82b157",
-  "bytes": 26067313,
+  "apkUrl": "https://github.com/chucheto30-max/movelyx-updates/releases/download/v1.61-b85/MOVELYX-1.61-actualizacion.apk",
+  "sha256": "fa2f2d80065f3e9e2c3614c32a301577d44424574914b77a220075fe7f0d1c2f",
+  "bytes": 26067309,
   "minSdk": 24,
-  "notes": "Faster playback startup, bilingual search, expanded cast and more relevant recommendations.",
+  "notes": "Fixed a display issue that delayed verified sports broadcasts.",
   "notesByLanguage": {
-    "en": "Faster playback startup, bilingual search, expanded cast and more relevant recommendations.",
-    "es": "Arranque de video más rápido, búsqueda bilingüe, reparto ampliado y recomendaciones más relacionadas."
+    "es": "Corregimos un fallo que retrasaba la aparición de transmisiones deportivas confirmadas.",
+    "en": "Fixed a display issue that delayed verified sports broadcasts."
   }
 }
