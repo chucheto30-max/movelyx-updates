@@ -1,14 +1,14 @@
 {
-  "versionCode": 85,
-  "versionName": "1.61",
+  "versionCode": 86,
+  "versionName": "1.62",
   "packageName": "com.movelyx.app",
-  "apkUrl": "https://github.com/chucheto30-max/movelyx-updates/releases/download/v1.61-b85/MOVELYX-1.61-actualizacion.apk",
-  "sha256": "fa2f2d80065f3e9e2c3614c32a301577d44424574914b77a220075fe7f0d1c2f",
-  "bytes": 26067309,
+  "apkUrl": "https://github.com/chucheto30-max/movelyx-updates/releases/download/v1.62-b86/MOVELYX-1.62-actualizacion.apk",
   "minSdk": 24,
-  "notes": "Fixed a display issue that delayed verified sports broadcasts.",
+  "notes": "Faster navigation in Sports and Live TV, automatic video quality, and improved playback controls. Check upcoming games, scores, and recent plays in Sports.",
   "notesByLanguage": {
-    "es": "Corregimos un fallo que retrasaba la aparición de transmisiones deportivas confirmadas.",
-    "en": "Fixed a display issue that delayed verified sports broadcasts."
-  }
+    "es": "Navegación más rápida en Deportes y TV en vivo, calidad de video automática y mejores controles de reproducción. Consulta próximos partidos, marcadores y últimas jugadas en Deportes.",
+    "en": "Faster navigation in Sports and Live TV, automatic video quality, and improved playback controls. Check upcoming games, scores, and recent plays in Sports."
+  },
+  "sha256": "c0d186605d0d92a5b33f92f8bd4495c7e6b1181eac0219fee513b42220124184",
+  "bytes": 26135308
 }
